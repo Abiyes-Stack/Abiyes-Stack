@@ -14,13 +14,13 @@ WIDTH = 470
 HEIGHT = 470
 
 ROWS = [
-    ("role", "Data Analyst"),
-    ("focus", "Supply Chain Analytics"),
-    ("stack", "Python · SQL · Tableau"),
-    ("models", "scikit-learn · XGBoost"),
-    ("systems", "Oracle ERP · SQLite"),
-    ("now", "Building an analytics portfolio"),
-    ("cert", "Google Data Analytics"),
+    ("role", "Financial Analyst"),
+    ("focus", "FP&A · forecasting & variance"),
+    ("degree", "BBA Accounting · U. of Arkansas"),
+    ("stack", "SQL · Python · Power BI · Excel"),
+    ("systems", "Oracle Fusion ERP"),
+    ("now", "Revenue variance decomposition"),
+    ("cert", "PL-300 · sitting Oct 2026"),
 ]
 
 
@@ -42,7 +42,7 @@ def render() -> None:
     cursor_animation = "" if preview else '<animate attributeName="opacity" values="1;0;1" dur="1s" begin="1.8s" repeatCount="indefinite" />'
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{HEIGHT}" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" aria-labelledby="title desc">
   <title id="title">Samuel Manson system information</title>
-  <desc id="desc">A terminal panel listing Samuel's data analytics focus, tools, project work, and certification.</desc>
+  <desc id="desc">A terminal panel listing Samuel's financial analysis focus, tools, project work, and certification.</desc>
   <rect x="1" y="1" width="{WIDTH - 2}" height="{HEIGHT - 2}" rx="12" fill="#0b1220" stroke="#22324e" stroke-width="2" />
   <path d="M1 39H{WIDTH - 1}" stroke="#22324e" />
   <circle cx="18" cy="20" r="5" fill="#fb7185" />
@@ -55,7 +55,7 @@ def render() -> None:
     <path d="M28 89H442" stroke="#22324e" />
     {''.join(groups)}
     <text x="28" y="431" fill="#67e8f9" font-size="11">status</text>
-    <text x="126" y="431" fill="#e2e8f0" font-size="11">ready for the next dataset</text>
+    <text x="126" y="431" fill="#e2e8f0" font-size="11">open to financial analyst roles</text>
     <rect x="332" y="421" width="7" height="12" fill="#67e8f9">{cursor_animation}</rect>
   </g>
 </svg>
