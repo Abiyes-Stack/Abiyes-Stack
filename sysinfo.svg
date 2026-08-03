@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="470" viewBox="0 0 470 470" role="img" aria-labelledby="title desc">
+  <title id="title">Samuel Manson system information</title>
+  <desc id="desc">A terminal panel listing Samuel's data analytics focus, tools, project work, and certification.</desc>
+  <rect x="1" y="1" width="468" height="468" rx="12" fill="#0b1220" stroke="#22324e" stroke-width="2" />
+  <path d="M1 39H469" stroke="#22324e" />
+  <circle cx="18" cy="20" r="5" fill="#fb7185" />
+  <circle cx="36" cy="20" r="5" fill="#fbbf24" />
+  <circle cx="54" cy="20" r="5" fill="#34d399" />
+  <text x="235" y="24" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="11">samuel@github:~</text>
+  <g font-family="monospace">
+    <text x="28" y="73" fill="#67e8f9" font-size="12">samuel@github</text>
+    <text x="126" y="73" fill="#64748b" font-size="12">$ whoami --verbose</text>
+    <path d="M28 89H442" stroke="#22324e" />
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.28s" fill="freeze" /><text x="28" y="117" fill="#64748b" font-size="11">role</text><text x="126" y="117" fill="#e2e8f0" font-size="12">Data Analyst</text><path d="M28 130H442" stroke="#172238" /></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.53s" dur="0.28s" fill="freeze" /><text x="28" y="160" fill="#64748b" font-size="11">focus</text><text x="126" y="160" fill="#e2e8f0" font-size="12">Supply Chain Analytics</text><path d="M28 173H442" stroke="#172238" /></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.71s" dur="0.28s" fill="freeze" /><text x="28" y="203" fill="#64748b" font-size="11">stack</text><text x="126" y="203" fill="#e2e8f0" font-size="12">Python · SQL · Tableau</text><path d="M28 216H442" stroke="#172238" /></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.89s" dur="0.28s" fill="freeze" /><text x="28" y="246" fill="#64748b" font-size="11">models</text><text x="126" y="246" fill="#e2e8f0" font-size="12">scikit-learn · XGBoost</text><path d="M28 259H442" stroke="#172238" /></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.07s" dur="0.28s" fill="freeze" /><text x="28" y="289" fill="#64748b" font-size="11">systems</text><text x="126" y="289" fill="#e2e8f0" font-size="12">Oracle ERP · SQLite</text><path d="M28 302H442" stroke="#172238" /></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.25s" dur="0.28s" fill="freeze" /><text x="28" y="332" fill="#64748b" font-size="11">now</text><text x="126" y="332" fill="#e2e8f0" font-size="12">Building an analytics portfolio</text><path d="M28 345H442" stroke="#172238" /></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.43s" dur="0.28s" fill="freeze" /><text x="28" y="375" fill="#64748b" font-size="11">cert</text><text x="126" y="375" fill="#e2e8f0" font-size="12">Google Data Analytics</text><path d="M28 388H442" stroke="#172238" /></g>
+    <text x="28" y="431" fill="#67e8f9" font-size="11">status</text>
+    <text x="126" y="431" fill="#e2e8f0" font-size="11">ready for the next dataset</text>
+    <rect x="332" y="421" width="7" height="12" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur="1s" begin="1.8s" repeatCount="indefinite" /></rect>
+  </g>
+</svg>

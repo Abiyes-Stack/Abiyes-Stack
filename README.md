@@ -1,21 +1,32 @@
-# Hi, I'm Samuel 
+<div align="center">
 
-## Data Analyst | Supply Chain & Business Analytics
+<h3><code>$ ./samuel --profile</code></h3>
 
-I'm a data analyst with hands-on experience in Oracle ERP implementation, logistics analysis, and supply chain operations. Currently building a portfolio of data-driven projects.
+<samp>Data Analyst · Supply Chain &amp; Business Analytics · Python / SQL</samp>
 
-### 🔧 Tools & Skills
-- **Languages:** Python, SQL
-- **Analytics:** Pandas, NumPy, Scikit-learn, XGBoost
-- **Visualization:** Tableau, Matplotlib, Seaborn, Plotly
-- **Databases:** SQLite, Oracle
-- **Other:** Google Data Analytics Certified, Excel, Git
+<br><br>
 
-### 📊 Portfolio Projects
+<h3><code>$ tail -f contributions.log</code></h3>
 
-| Project | Description | Tools |
-|---------|-------------|-------|
-| [DataCo Supply Chain Analysis](https://github.com/Abiyes-Stack/dataco-supply-chain-analysis) | 3-tier analysis: EDA, SQL dashboard, ML prediction & fraud detection | Python, SQL, Scikit-learn, Plotly |
+<img src="./graph.svg" width="900" alt="Samuel's animated GitHub contribution graph" />
 
-### 📫 Connect
-- [LinkedIn](https://www.linkedin.com/in/samuel-manson-endeboh-7a66a4136/)
+<br><br>
+
+<h3><code>$ whoami --verbose</code></h3>
+
+<table>
+  <tr>
+    <td valign="top"><img src="./portrait.svg" width="390" alt="Animated ASCII portrait of Samuel Manson" /></td>
+    <td valign="top"><img src="./sysinfo.svg" width="470" alt="Terminal panel describing Samuel's analytics experience and tools" /></td>
+  </tr>
+</table>
+
+<br>
+
+<samp>
+  <a href="https://www.linkedin.com/in/samuel-manson-endeboh-7a66a4136/">linkedin</a>
+  ·
+  <a href="https://github.com/Abiyes-Stack/dataco-supply-chain-analysis">featured project: DataCo supply chain analysis</a>
+</samp>
+
+</div>
