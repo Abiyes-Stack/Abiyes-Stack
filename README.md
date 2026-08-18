@@ -24,7 +24,7 @@
 <br>
 
 <samp>
-  <a href="https://www.linkedin.com/in/samuel-manson-endeboh-7a66a4136/">linkedin</a>
+  <a href="https://www.linkedin.com/in/samuel-manson-endeboh/">linkedin</a>
   ·
   <a href="https://github.com/Abiyes-Stack/revenue-variance-bridge">featured project: revenue variance bridge</a>
 </samp>
